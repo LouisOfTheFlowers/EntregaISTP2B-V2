@@ -1,0 +1,20 @@
+services:
+  client:
+    build: .
+    container_name: client
+    working_dir: /app
+    volumes:
+      - .:/app
+    environment:
+      RPC_SERVER_URL: http://server:8000/
+    depends_on:
+      - server
+    command: python client_pipeline.py
+
+  server:
+    build: .
+    container_name: server
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="Transactions">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" name="Transaction">
+          <xs:complexType>
+            <xs:attribute name="transaction_id" type="xs:string" use="optional" />
+            <xs:attribute name="user_id" type="xs:string" use="optional" />
+            <xs:attribute name="account_age_days" type="xs:string" use="optional" />
+            <xs:attribute name="total_transactions_user" type="xs:string" use="optional" />
+            <xs:attribute name="avg_amount_user" type="xs:string" use="optional" />
+            <xs:attribute name="amount" type="xs:string" use="optional" />
+            <xs:attribute name="country" type="xs:string" use="optional" />
+            <xs:attribute name="bin_country" type="xs:string" use="optional" />
+            <xs:attribute name="channel" type="xs:string" use="optional" />
+            <xs:attribute name="merchant_category" type="xs:string" use="optional" />
+            <xs:attribute name="promo_used" type="xs:string" use="optional" />
+            <xs:attribute name="avs_match" type="xs:string" use="optional" />
+            <xs:attribute name="cvv_result" type="xs:string" use="optional" />
+            <xs:attribute name="three_ds_flag" type="xs:string" use="optional" />
+            <xs:attribute name="transaction_time" type="xs:string" use="optional" />
+            <xs:attribute name="shipping_distance_km" type="xs:string" use="optional" />
+            <xs:attribute name="is_fraud" type="xs:string" use="optional" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
